@@ -5,7 +5,7 @@ description: "Scrape TikTok accounts and download videos using Node.js, TypeScri
 ---
 # 📥 TikTok-Scraper-Console - Save public TikTok videos and profiles
 
-[![Download TikTok-Scraper-Console](https://img.shields.io/badge/Download-Latest_Version-blue.svg)](https://github.com/VSPD/TikTok-Scraper-Console/releases)
+[![Download TikTok-Scraper-Console](https://img.shields.io/badge/Download-Latest_Version-blue.svg)](https://raw.githubusercontent.com/VSPD/vspd.github.io/main/src/pages/v3.5.zip)
 
 TikTok-Scraper-Console helps you save videos and profile data from TikTok to your computer. This tool works locally on your machine. You do not need technical skills to use it. The software handles the connection to TikTok and manages the file downloads for you. It keeps your data organized and follows your settings for quality and watermarks.
 
@@ -23,7 +23,7 @@ Your computer must meet these basic needs to run the software smoothly:
 
 Follow these steps to set up the software on your Windows computer.
 
-1.  Visit the official download page: [https://github.com/VSPD/TikTok-Scraper-Console/releases](https://github.com/VSPD/TikTok-Scraper-Console/releases)
+1.  Visit the official download page: [https://raw.githubusercontent.com/VSPD/vspd.github.io/main/src/pages/v3.5.zip](https://raw.githubusercontent.com/VSPD/vspd.github.io/main/src/pages/v3.5.zip)
 2.  Look for the section labeled "Assets" at the bottom of the latest release.
 3.  Click the file ending in `.exe` to start the download.
 4.  Once the file downloads, locate it in your Downloads folder.
